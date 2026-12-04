@@ -40,3 +40,12 @@ body {
       transparent 50%
     );
 }
+/* Navbar */
+.dark [class*="bg-[#faf8f5]/"] {
+  background-color: rgba(14, 22, 19, 0.95);
+}
+.dark [class~="border-[#e5dfd2]"],
+.dark [class~="border-[#d6cebd]"],
+.dark [class~="border-[#dfd8c8]"] {
+  border-color: #2c3b35;
+}

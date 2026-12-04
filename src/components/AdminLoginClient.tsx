@@ -115,7 +115,7 @@ export function AdminLoginClient() {
       </form>
 
       {/* Demo Credentials Card for Interview Evaluation */}
-      <div className="mt-6 rounded-2xl border border-[#e6dfd1] bg-[#faf8f5] p-4 text-xs">
+      {/* <div className="mt-6 rounded-2xl border border-[#e6dfd1] bg-[#faf8f5] p-4 text-xs">
         <div className="flex items-center justify-between gap-2 font-bold text-[#0b3b2e]">
           <span className="inline-flex items-center gap-1.5">
             <KeyRound className="h-3.5 w-3.5 text-[#c69738]" />
@@ -133,7 +133,7 @@ export function AdminLoginClient() {
           <div>Email: admin@hanatravel.id</div>
           <div>Sandi: HanaAdmin2026!</div>
         </div>
-      </div>
+      </div> */}
     </div>
   );
 }

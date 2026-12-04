@@ -784,6 +784,15 @@ export async function updateInquiryStatus(
   return res.rows[0] ? mapInquiryRow(res.rows[0]) : null;
 }
 
+export async function deleteInquiry(id: number): Promise<boolean> {
+  const db = await ensureDb();
+  const res = await db.execute({
+    sql: "DELETE FROM inquiries WHERE id = ?",
+    args: [id],
+  });
+  return res.rowsAffected > 0;
+}
+
 export async function authenticateAdmin(
   email: string,
   password: string,

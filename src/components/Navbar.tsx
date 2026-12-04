@@ -13,6 +13,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { DEMO_HOTLINE_DISPLAY } from "@/lib/format";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "/", label: "Beranda" },
@@ -153,6 +154,7 @@ export function Navbar() {
               Galeri &amp; Manasik
             </Link>
           )}
+           <ThemeToggle />
           <Link
             href="/daftar"
             className="inline-flex items-center justify-center whitespace-nowrap rounded-xl bg-[#0b3b2e] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#13604b]"
@@ -162,14 +164,17 @@ export function Navbar() {
         </div>
 
         {/* Mobile Menu Toggle */}
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          aria-label="Toggle Menu"
-          className="inline-flex items-center justify-center rounded-xl border border-[#dfd8c8] bg-white p-2 text-[#0b3b2e] lg:hidden"
-        >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+       <div className="flex items-center gap-2 lg:hidden">
+  <ThemeToggle />
+  <button
+    type="button"
+    onClick={() => setMobileOpen((prev) => !prev)}
+    aria-label="Toggle Menu"
+    className="inline-flex items-center justify-center rounded-xl border border-[#dfd8c8] bg-white p-2 text-[#0b3b2e]"
+  >
+    {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+  </button>
+</div>
       </div>
 
       {/* Mobile Drawer */}
