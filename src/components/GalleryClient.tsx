@@ -20,7 +20,8 @@ const GALLERY_PHOTOS = [
   {
     src: "/images/jamaah-keberangkatan.jpg",
     title: "Pelepasan Rombongan Keluarga di Terminal 3",
-    caption: "Seragam batik & jaket resmi Hana Travel saat briefing keberangkatan.",
+    caption:
+      "Seragam batik & jaket resmi Al-Mabrur Wisata saat briefing keberangkatan.",
     category: "Keberangkatan",
   },
   {
@@ -47,7 +48,7 @@ const MANASIK_SCHEDULES = [
   {
     title: "Manasik Teori & Fiqih Umroh Batch Januari 2027",
     date: "Sabtu, 9 Januari 2027 • 09.00 – 12.00 WIB",
-    mode: "Tatap Muka (Graha Hana Kemang)",
+    mode: "Tatap Muka (Graha Al-Mabrur Kemang)",
     ustadz: "KH. Dr. Syarif Hidayatullah, Lc., M.A.",
     isOnline: false,
   },
@@ -141,7 +142,7 @@ export function GalleryClient() {
           </h2>
           <p className="mt-1 text-sm text-[#52605a]">
             Klik foto untuk melihat detail dokumentasi fasilitas dan suasana
-            ibadah jamaah Hana Travel Umroh.
+            ibadah jamaah Al-Mabrur Wisata.
           </p>
         </div>
 

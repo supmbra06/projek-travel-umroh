@@ -112,7 +112,7 @@ export default async function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
-              Bersama <strong>Hana Travel Umroh</strong>, nikmati perjalanan
+              Bersama <strong>Al-Mabrur Wisata</strong>, nikmati perjalanan
               ibadah yang amanah, transparan, hotel tepat di pelataran masjid,
               dan bimbingan manasik sesuai tuntunan sunnah Rasulullah SAW.
             </p>
@@ -323,7 +323,7 @@ export default async function HomePage() {
             Suara Hati Jamaah
           </span>
           <h2 className="mt-2 font-serif text-3xl font-bold text-[#0b3b2e] sm:text-4xl">
-            Kisah &amp; Testimoni Alumni Jamaah Hana Travel
+            Kisah &amp; Testimoni Alumni Jamaah Al-Mabrur Wisata
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm text-[#52605a]">
             Kepercayaan ribuan keluarga Indonesia menjadi amanah terbesar kami

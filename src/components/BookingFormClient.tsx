@@ -199,7 +199,7 @@ export function BookingFormClient({
       }
       if (typeof window !== "undefined") {
         window.localStorage.setItem(
-          "hana_last_booking_code",
+          "almabrur_last_booking_code",
           data.booking.bookingCode,
         );
         window.history.replaceState(
@@ -230,7 +230,7 @@ export function BookingFormClient({
   // SUCCESS INVOICE VIEW
   if (createdBooking) {
     const waConfirmUrl = buildWhatsAppLink(
-      `Assalamu'alaikum Hana Travel Umroh, saya baru saja mendaftar dengan Kode Booking ${createdBooking.bookingCode} atas nama ${createdBooking.leaderName} (${createdBooking.jamaahCount} jamaah, ${createdBooking.packageTitleSnapshot}). Mohon panduan verifikasi DP.`,
+      `Assalamu'alaikum Al-Mabrur Wisata, saya baru saja mendaftar dengan Kode Booking ${createdBooking.bookingCode} atas nama ${createdBooking.leaderName} (${createdBooking.jamaahCount} jamaah, ${createdBooking.packageTitleSnapshot}). Mohon panduan verifikasi DP.`,
     );
 
     return (
@@ -310,7 +310,7 @@ export function BookingFormClient({
         <div className="mt-6 rounded-2xl bg-[#0b3b2e] p-5 text-white">
           <div className="flex items-center gap-2 text-sm font-bold text-[#e8c97a]">
             <Building2 className="h-4 w-4" />
-            Instruksi Transfer DP Resmi (a.n. PT Hana Wisata Haramain)
+            Instruksi Transfer DP Resmi (a.n. PT Al-Mabrur Berkah Haramain)
           </div>
           <div className="mt-3 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2">
             <div className="rounded-xl bg-white/10 p-3">
@@ -816,7 +816,7 @@ export function BookingFormClient({
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700" />
                 <span>
                   Dengan menekan tombol konfirmasi, data Anda tercatat di sistem
-                  Hana Travel Umroh dan kuota seat dikunci sementara menunggu
+                  Al-Mabrur Wisata dan kuota seat dikunci sementara menunggu
                   verifikasi DP resmi perusahaan.
                 </span>
               </div>

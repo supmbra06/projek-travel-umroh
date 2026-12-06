@@ -4,7 +4,7 @@ import { GalleryClient } from "@/components/GalleryClient";
 export const metadata: Metadata = {
   title: "Galeri & Jadwal Manasik",
   description:
-    "Lihat jadwal bimbingan manasik terdekat serta galeri dokumentasi keberangkatan dan akomodasi jamaah Hana Travel Umroh.",
+    "Lihat jadwal bimbingan manasik terdekat serta galeri dokumentasi keberangkatan dan akomodasi jamaah Al-Mabrur Wisata.",
 };
 
 export default function GalleryPage() {

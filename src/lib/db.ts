@@ -176,8 +176,8 @@ async function runSchemaAndSeed(): Promise<void> {
     await db.execute({
       sql: "INSERT INTO users (email, name, role, password_hash) VALUES (?, ?, ?, ?)",
       args: [
-        "admin@hanatravel.id",
-        "Hj. Hana Amalia (Admin Utama)",
+        "admin@almabrurwisata.id",
+        "Hj. Rahma Maulida (Admin Utama)",
         "superadmin",
         hashPassword("HanaAdmin2026!"),
       ],

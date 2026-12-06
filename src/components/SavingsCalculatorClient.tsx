@@ -285,8 +285,8 @@ export function SavingsCalculatorClient({
           {leadSuccess ? (
             <div className="mt-4 flex items-center gap-2 rounded-xl bg-emerald-50 p-4 text-xs font-semibold text-emerald-800">
               <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
-              Rencana tabungan Anda telah dicatat! Tim Hana Travel akan segera
-              menghubungi Anda.
+              Rencana tabungan Anda telah dicatat! Tim Al-Mabrur Wisata akan
+              segera menghubungi Anda.
             </div>
           ) : (
             <form onSubmit={handleSavePlan} className="mt-4 space-y-3">

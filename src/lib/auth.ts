@@ -2,13 +2,13 @@ import crypto from "node:crypto";
 import { cookies } from "next/headers";
 import type { AdminUser } from "./types";
 
-export const SESSION_COOKIE_NAME = "hana_admin_session";
+export const SESSION_COOKIE_NAME = "almabrur_admin_session";
 const SESSION_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days
 
 function getSecret(): string {
   return (
     process.env.SESSION_SECRET ||
-    "hana-travel-umroh-interview-session-secret-2026"
+    "al-mabrur-wisata-interview-session-secret-2026"
   );
 }
 

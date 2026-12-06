@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Kalkulator Tabungan & Cicilan Umroh Syariah",
   description:
-    "Hitung rencana tabungan bulanan dan harian tanpa riba untuk keberangkatan umroh bersama keluarga di Hana Travel Umroh.",
+    "Hitung rencana tabungan bulanan dan harian tanpa riba untuk keberangkatan umroh bersama keluarga di Al-Mabrur Wisata.",
 };
 
 export default async function CalculatorPage() {

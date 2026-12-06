@@ -19,11 +19,11 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    default: "Hana Travel Umroh | Penyelenggara Umroh Resmi Berizin Kemenag",
-    template: "%s | Hana Travel Umroh",
+    default: "Al-Mabrur Wisata | Penyelenggara Umroh Resmi Berizin Kemenag",
+    template: "%s | Al-Mabrur Wisata",
   },
   description:
-    "Hana Travel Umroh (PT Hana Wisata Haramain) melayani perjalanan ibadah Umroh Reguler, VIP, dan Umroh Plus Wisata Muslim dengan bimbingan sesuai sunnah, hotel dekat pelataran masjid, dan sistem booking transparan.",
+    "Al-Mabrur Wisata (PT Al-Mabrur Berkah Haramain) melayani perjalanan ibadah Umroh Reguler, VIP, dan Umroh Plus Wisata Muslim dengan bimbingan sesuai sunnah, hotel dekat pelataran masjid, dan sistem booking transparan.",
 };
 
 export default function RootLayout({

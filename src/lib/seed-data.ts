@@ -815,7 +815,7 @@ export const SEED_PACKAGES: SeedPackageInput[] = [
       "Hotel Bintang 4 nyaman dekat masjid di Makkah & Madinah",
       "Makan 3x sehari menu Indonesia",
       "Bus AC Executive, Visa Umroh & Asuransi Perjalanan",
-      "Koper, seragam batik Hana Travel, buku doa & Zamzam 5L",
+      "Koper, seragam batik Al-Mabrur Wisata, buku doa & Zamzam 5L",
     ],
     excluded: [
       "Paspor & vaksinasi meningitis",
@@ -870,9 +870,9 @@ Sebagai penutup rukun umroh, jamaah melakukan tahallul. Laki-laki lebih utama me
 • Sertifikat Vaksinasi Meningitis (ICV / Buku Kuning) yang berlaku dan Vaksin Polio sesuai edaran terbaru Kementerian Kesehatan RI.
 • Fotokopi Buku Nikah bagi pasangan suami istri yang berangkat bersama, atau Akta Kelahiran bagi anak yang berangkat bersama orang tua.
 
-Tim administrasi Hana Travel Umroh akan mendampingi proses verifikasi berkas secara digital dan fisik sejak hari pertama pendaftaran melalui fitur Cek Status Dokumen.`,
+Tim administrasi Al-Mabrur Wisata akan mendampingi proses verifikasi berkas secara digital dan fisik sejak hari pertama pendaftaran melalui fitur Cek Status Dokumen.`,
     imageUrl: "/images/jamaah-keberangkatan.jpg",
-    author: "Tim Operasional Hana Travel",
+    author: "Tim Operasional Al-Mabrur Wisata",
     readMinutes: 4,
     publishedAt: "2026-11-24",
     isPublished: true,
@@ -905,18 +905,18 @@ Siapkan obat rutin dengan resep dokter, plester kaki, pelembap bibir/kulit untuk
   {
     slug: "mengenal-5-pasti-umroh-kemenag-travel-resmi",
     title: "Mengenal Program 5 Pasti Umroh Kemenag Sebelum Memilih Biro Travel",
-    category: "Berita Hana",
+    category: "Berita Al-Mabrur",
     excerpt:
       "Hindari risiko penipuan perjalanan ibadah dengan memeriksa izin PPIU resmi, kepastian jadwal terbang, harga wajar, hotel terkonfirmasi, dan visa.",
     content: `Kementerian Agama Republik Indonesia mengimbau calon jamaah untuk selalu berpegang pada prinsip 5 Pasti Umroh:
 
-1. Pasti Travelnya Berizin: Pastikan biro travel mengantongi izin resmi PPIU yang dapat dicek langsung di aplikasi SISKOPATUH Kemenag. PT Hana Wisata Haramain (Hana Travel Umroh) terdaftar resmi dengan izin PPIU No. U.284 Tahun 2024 berakreditasi A.
+1. Pasti Travelnya Berizin: Pastikan biro travel mengantongi izin resmi PPIU yang dapat dicek langsung di aplikasi SISKOPATUH Kemenag. PT Al-Mabrur Berkah Haramain (Al-Mabrur Wisata) terdaftar resmi dengan izin PPIU No. U.284 Tahun 2024 berakreditasi A.
 2. Pasti Jadwalnya: Tanggal keberangkatan, rute, serta nama maskapai jelas sejak awal pendaftaran (bukan sekadar janji tahun depan tanpa tiket).
 3. Pasti Terbangnya: Nomor penerbangan dan booking group maskapai telah dikonfirmasi.
 4. Pasti Hotelnya: Nama hotel di Makkah dan Madinah tertulis jelas pada kontrak paket beserta jarak dan standar kamarnya.
 5. Pasti Visanya: Visa umroh terbit sebelum jadwal keberangkatan melalui penyelenggara resmi.`,
     imageUrl: "/images/madinah-nabawi.jpg",
-    author: "Hana Travel Compliance",
+    author: "Al-Mabrur Wisata Compliance",
     readMinutes: 4,
     publishedAt: "2026-12-01",
     isPublished: true,

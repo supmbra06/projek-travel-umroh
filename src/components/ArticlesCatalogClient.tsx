@@ -11,7 +11,7 @@ const ARTICLE_CATEGORIES = [
   "Panduan Manasik",
   "Persiapan Ibadah",
   "Tips Perjalanan",
-  "Berita Hana",
+  "Berita Al-Mabrur",
 ];
 
 export function ArticlesCatalogClient({

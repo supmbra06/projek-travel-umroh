@@ -11,7 +11,7 @@ export function WhatsAppButton() {
 
   const isWaReady = hasConfiguredWhatsApp();
   const url = buildWhatsAppLink(
-    "Assalamu'alaikum Hana Travel Umroh, saya ingin berkonsultasi mengenai paket keberangkatan umroh terbaru.",
+    "Assalamu'alaikum Al-Mabrur Wisata, saya ingin berkonsultasi mengenai paket keberangkatan umroh terbaru.",
   );
 
   const cls =

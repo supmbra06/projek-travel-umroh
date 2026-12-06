@@ -38,7 +38,7 @@ export function PackageDetailClient({ pkg }: { pkg: UmrohPackage }) {
   const totalDp = pkg.dpAmount * pax;
 
   const waMessage = buildWhatsAppLink(
-    `Assalamu'alaikum Hana Travel Umroh, saya tertarik dengan paket "${pkg.title}" (${selectedRoom}, ${pax} jamaah). Mohon info ketersediaan seat & jadwal manasiknya.`,
+    `Assalamu'alaikum Al-Mabrur Wisata, saya tertarik dengan paket "${pkg.title}" (${selectedRoom}, ${pax} jamaah). Mohon info ketersediaan seat & jadwal manasiknya.`,
   );
 
   return (

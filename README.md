@@ -1,6 +1,6 @@
-# Hana Travel Umroh — Website Fullstack Penyelenggara Perjalanan Ibadah Umroh
+# Al-Mabrur Wisata — Website Fullstack Penyelenggara Perjalanan Ibadah Umroh
 
-Projek website fullstack **Hana Travel Umroh (PT Hana Wisata Haramain)** yang dibangun menggunakan **Next.js App Router, TypeScript, Tailwind CSS v4, dan SQLite (`@libsql/client`)**. Dirancang untuk memenuhi standar operasional biro perjalanan umroh modern di Indonesia dengan alur layanan jamaah dari eksplorasi paket hingga portal operasional admin.
+Projek website fullstack **Al-Mabrur Wisata (PT Al-Mabrur Berkah Haramain)** yang dibangun menggunakan **Next.js App Router, TypeScript, Tailwind CSS v4, dan SQLite (`@libsql/client`)**. Dirancang untuk memenuhi standar operasional biro perjalanan umroh modern di Indonesia dengan alur layanan jamaah dari eksplorasi paket hingga portal operasional admin.
 
 ## Fitur Utama
 
@@ -21,7 +21,7 @@ Projek website fullstack **Hana Travel Umroh (PT Hana Wisata Haramain)** yang di
 - **Ringkasan KPI**: Total dana masuk, total jamaah terdaftar, tingkat okupansi kursi per paket, antrean verifikasi DP, konfirmasi transfer masuk, dan pesan konsultasi baru.
 - **Kelola Pendaftaran & Verifikasi Dokumen**: Admin dapat memperbarui nominal pembayaran, status pembayaran (*Menunggu DP → DP Terverifikasi → Cicilan Berjalan → Lunas → Dibatalkan*), status visa, mencentang 6 checklist berkas jamaah, **Export CSV Manifest Jamaah**, dan **Hapus Permanen** booking (dengan pengembalian kuota kursi otomatis).
 - **Verifikasi Konfirmasi Transfer**: Panel 1-klik untuk menyetujui atau menolak laporan transfer jamaah dan otomatis memperbarui saldo terbayar.
-- **Manajemen Paket (CRUD), Artikel, & Leads Konsultasi**: Tambah/edit/hapus paket umroh, terbitkan/hapus artikel panduan, dan tindak lanjuti pesan konsultasi.
+- **CRUD Paket, Artikel, & Leads Konsultasi**: Tambah/edit/hapus paket umroh, terbitkan/hapus artikel panduan, dan tindak lanjuti atau hapus pesan konsultasi.
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router) + React 19
@@ -44,7 +44,7 @@ Buka `http://localhost:3000` di browser.
 
 ### Akun & Data Demo untuk Pengujian
 - **Portal Admin (`/admin/login`)**:
-  - Email: `admin@hanatravel.id`
+  - Email: `admin@almabrurwisata.id`
   - Kata Sandi: `HanaAdmin2026!`
 - **Kode Booking Contoh (`/cek-booking`)**:
   - `HTU-2612-1042` (Cicilan Berjalan • Dokumen Lengkap)

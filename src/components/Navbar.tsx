@@ -13,7 +13,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { DEMO_HOTLINE_DISPLAY } from "@/lib/format";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";  
 
 const NAV_LINKS = [
   { href: "/", label: "Beranda" },
@@ -60,14 +60,14 @@ export function BrandMark({ light = false }: { light?: boolean }) {
             light ? "text-white" : "text-[#0b3b2e]"
           }`}
         >
-          HANA TRAVEL
+          AL-MABRUR
         </span>
         <span
           className={`block text-[10px] font-semibold uppercase tracking-[0.18em] ${
             light ? "text-[#e8c97a]" : "text-[#c69738]"
           }`}
         >
-          Umroh &amp; Halal Tour
+          Wisata Umroh &amp; Halal
         </span>
       </div>
     </div>

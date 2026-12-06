@@ -413,7 +413,7 @@ export function AdminDashboardClient({ user, initialSummary, initialPackages, in
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `manifest-jamaah-hana-travel-${new Date().toISOString().slice(0, 10)}.csv`;
+    link.download = `manifest-jamaah-al-mabrur-${new Date().toISOString().slice(0, 10)}.csv`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -433,7 +433,7 @@ export function AdminDashboardClient({ user, initialSummary, initialPackages, in
       {/* Top Admin Header */}
       <div className="flex flex-col justify-between gap-4 rounded-3xl bg-[#0b3b2e] px-6 py-6 text-white sm:flex-row sm:items-center sm:px-8">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-[#e8c97a]">Panel Operasional Hana Travel Umroh</span>
+          <span className="text-xs font-bold uppercase tracking-wider text-[#e8c97a]">Panel Operasional Al-Mabrur Wisata</span>
           <h1 className="mt-1 font-serif text-3xl font-bold">Dashboard Pengelola</h1>
           <p className="mt-0.5 text-xs text-white/75">
             Masuk sebagai <strong>{user.name}</strong> ({user.email})
@@ -822,7 +822,7 @@ export function AdminDashboardClient({ user, initialSummary, initialPackages, in
                       <option value="Selesai">Selesai</option>
                     </select>
                     {(() => {
-                      const waUrl = buildCustomerWhatsAppLink(inq.phone, `Assalamu'alaikum Bapak/Ibu ${inq.name}, kami dari Hana Travel Umroh menindaklanjuti pesan konsultasi Anda mengenai ${inq.topic}.`);
+                      const waUrl = buildCustomerWhatsAppLink(inq.phone, `Assalamu'alaikum Bapak/Ibu ${inq.name}, kami dari Al-Mabrur Wisata menindaklanjuti pesan konsultasi Anda mengenai ${inq.topic}.`);
                       if (!waUrl) {
                         return <span className="rounded-lg border border-[#dcd4c4] bg-[#faf8f5] px-3 py-1.5 text-xs font-semibold text-[#7c8a84]">Nomor Demo</span>;
                       }
@@ -1211,7 +1211,7 @@ export function AdminDashboardClient({ user, initialSummary, initialPackages, in
                     <option value="Panduan Manasik">Panduan Manasik</option>
                     <option value="Persiapan Ibadah">Persiapan Ibadah</option>
                     <option value="Tips Perjalanan">Tips Perjalanan</option>
-                    <option value="Berita Hana">Berita Hana</option>
+                    <option value="Berita Al-Mabrur">Berita Al-Mabrur</option>
                   </select>
                 </div>
                 <div>

@@ -38,6 +38,14 @@ const DEFAULT_CHECKLIST: DocumentChecklist = {
   pasFoto: false,
 };
 
+function normalizeBrandText(text: string): string {
+  return text
+    .replace(/PT Hana Wisata Haramain/g, "PT Al-Mabrur Berkah Haramain")
+    .replace(/Hana Travel Umroh/g, "Al-Mabrur Wisata")
+    .replace(/Hana Travel/g, "Al-Mabrur Wisata")
+    .replace(/Berita Hana/g, "Berita Al-Mabrur");
+}
+
 function mapPackageRow(row: Row): UmrohPackage {
   return {
     id: Number(row.id),
@@ -65,10 +73,10 @@ function mapPackageRow(row: Row): UmrohPackage {
     quotaRemaining: Number(row.quota_remaining),
     imageUrl: String(row.image_url),
     gallery: safeJson<string[]>(row.gallery_json, []),
-    highlights: safeJson<string[]>(row.highlights_json, []),
+    highlights: safeJson<string[]>(row.highlights_json, []).map(normalizeBrandText),
     itinerary: safeJson<ItineraryDay[]>(row.itinerary_json, []),
-    included: safeJson<string[]>(row.included_json, []),
-    excluded: safeJson<string[]>(row.excluded_json, []),
+    included: safeJson<string[]>(row.included_json, []).map(normalizeBrandText),
+    excluded: safeJson<string[]>(row.excluded_json, []).map(normalizeBrandText),
     muthawwif: String(row.muthawwif),
     isFeatured: Number(row.is_featured) === 1,
     isActive: Number(row.is_active) === 1,
@@ -120,12 +128,14 @@ function mapArticleRow(row: Row): ArticleRecord {
   return {
     id: Number(row.id),
     slug: String(row.slug),
-    title: String(row.title),
-    category: String(row.category) as ArticleRecord["category"],
-    excerpt: String(row.excerpt),
-    content: String(row.content),
+    title: normalizeBrandText(String(row.title)),
+    category: normalizeBrandText(
+      String(row.category),
+    ) as ArticleRecord["category"],
+    excerpt: normalizeBrandText(String(row.excerpt)),
+    content: normalizeBrandText(String(row.content)),
     imageUrl: String(row.image_url),
-    author: String(row.author),
+    author: normalizeBrandText(String(row.author)),
     readMinutes: Number(row.read_minutes),
     publishedAt: String(row.published_at),
     isPublished: Number(row.is_published) === 1,
@@ -798,11 +808,23 @@ export async function authenticateAdmin(
   password: string,
 ): Promise<AdminUser | null> {
   const db = await ensureDb();
-  const res = await db.execute({
+  const normalizedEmail = email.trim().toLowerCase();
+  let res = await db.execute({
     sql: "SELECT * FROM users WHERE LOWER(email) = LOWER(?) LIMIT 1",
-    args: [email.trim()],
+    args: [normalizedEmail],
   });
-  const row = res.rows[0];
+  let row = res.rows[0];
+  let displayAsNewBrand = false;
+
+  // Backward-compatible lookup when local SQLite was preserved without reset
+  if (!row && normalizedEmail === "admin@almabrurwisata.id") {
+    res = await db.execute({
+      sql: "SELECT * FROM users WHERE LOWER(email) = LOWER(?) LIMIT 1",
+      args: ["admin@hanatravel.id"],
+    });
+    row = res.rows[0];
+    displayAsNewBrand = Boolean(row);
+  }
   if (!row) return null;
 
   const isValid = verifyPassword(password, String(row.password_hash));
@@ -810,8 +832,10 @@ export async function authenticateAdmin(
 
   return {
     id: Number(row.id),
-    email: String(row.email),
-    name: String(row.name),
+    email: displayAsNewBrand ? "admin@almabrurwisata.id" : String(row.email),
+    name: displayAsNewBrand
+      ? "Hj. Rahma Maulida (Admin Utama)"
+      : String(row.name),
     role: String(row.role),
   };
 }

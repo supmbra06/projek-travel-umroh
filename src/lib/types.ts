@@ -116,7 +116,11 @@ export interface ArticleRecord {
   id: number;
   slug: string;
   title: string;
-  category: "Panduan Manasik" | "Persiapan Ibadah" | "Tips Perjalanan" | "Berita Hana";
+  category:
+    | "Panduan Manasik"
+    | "Persiapan Ibadah"
+    | "Tips Perjalanan"
+    | "Berita Al-Mabrur";
   excerpt: string;
   content: string;
   imageUrl: string;

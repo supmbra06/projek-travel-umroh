@@ -40,12 +40,105 @@ body {
       transparent 50%
     );
 }
-/* Navbar */
+
+/* ===== DARK MODE ===== */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background: #0e1613;
+  color: #e6efe9;
+}
+
+/* Latar kartu, panel & pill overlay */
+.dark [class~="bg-white"] {
+  background-color: #16221d;
+}
+.dark [class~="bg-white/95"] {
+  background-color: rgba(15, 25, 21, 0.92);
+}
+.dark [class~="bg-[#faf8f5]"] {
+  background-color: #1b2a25;
+}
 .dark [class*="bg-[#faf8f5]/"] {
   background-color: rgba(14, 22, 19, 0.95);
 }
+.dark [class~="bg-[#f2ede3]"],
+.dark [class*="bg-[#f2ede3]/"] {
+  background-color: #121c18;
+}
+.dark [class~="bg-[#efe9dc]"] {
+  background-color: #24342e;
+}
+.dark [class~="bg-[#f5ebd1]"],
+.dark [class*="bg-[#f5ebd1]/"] {
+  background-color: rgba(198, 151, 56, 0.18);
+}
+.dark [class~="bg-[#0b3b2e]/10"] {
+  background-color: rgba(232, 201, 122, 0.14);
+}
+.dark [class~="bg-[#0b3b2e]/5"] {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+.dark [class~="bg-emerald-50"] {
+  background-color: rgba(16, 185, 129, 0.14);
+}
+.dark [class~="bg-red-50"] {
+  background-color: rgba(239, 68, 68, 0.14);
+}
+
+/* Teks */
+.dark [class~="text-[#0b3b2e]"],
+.dark [class~="text-[#17221e]"] {
+  color: #e6efe9;
+}
+.dark [class~="text-[#52605a]"],
+.dark [class~="text-[#394842]"],
+.dark [class~="text-[#4b5a54]"] {
+  color: #a9b9b1;
+}
+.dark [class~="text-[#7c8a84]"],
+.dark [class~="text-[#8c9892]"] {
+  color: #93a79d;
+}
+.dark [class~="text-[#8a6319]"] {
+  color: #f0cf7d;
+}
+.dark [class~="text-emerald-800"],
+.dark [class~="text-emerald-900"],
+.dark [class~="text-emerald-950"] {
+  color: #a7f3d0;
+}
+.dark [class~="text-red-700"] {
+  color: #fca5a5;
+}
+
+/* Border */
+.dark [class~="border-[#dfd7c7]"],
+.dark [class~="border-[#e6dfd1]"],
+.dark [class~="border-[#dcd4c4]"],
+.dark [class~="border-[#f0eadc]"],
+.dark [class~="border-[#efe9dc]"],
+.dark [class~="border-[#ebe4d5]"],
 .dark [class~="border-[#e5dfd2]"],
 .dark [class~="border-[#d6cebd]"],
 .dark [class~="border-[#dfd8c8]"] {
   border-color: #2c3b35;
+}
+.dark [class~="border-[#0b3b2e]"] {
+  border-color: #c69738;
+}
+.dark [class~="border-emerald-200"] {
+  border-color: rgba(16, 185, 129, 0.35);
+}
+.dark [class~="border-red-200"] {
+  border-color: rgba(239, 68, 68, 0.35);
+}
+
+/* Input form */
+.dark input,
+.dark select,
+.dark textarea {
+  color: #e6efe9;
 }

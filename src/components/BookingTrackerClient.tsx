@@ -33,7 +33,10 @@ function subscribeLastBooking(cb: () => void) {
 
 function getLastBookingSnapshot(): string | null {
   if (typeof window === "undefined") return null;
-  return window.localStorage.getItem("hana_last_booking_code");
+  return (
+    window.localStorage.getItem("almabrur_last_booking_code") ||
+    window.localStorage.getItem("hana_last_booking_code")
+  );
 }
 
 const CHECKLIST_LABELS: { key: keyof DocumentChecklist; label: string }[] = [
@@ -277,10 +280,10 @@ export function BookingTrackerClient({
             <div className="flex items-center justify-between">
               <div>
                 <h1 className="font-serif text-2xl font-bold text-[#0b3b2e]">
-                  HANA TRAVEL UMROH — PT HANA WISATA HARAMAIN
+                  AL-MABRUR WISATA — PT AL-MABRUR BERKAH HARAMAIN
                 </h1>
                 <p className="text-xs text-[#52605a]">
-                  Resmi Berizin PPIU Kemenag RI No. U.284/2024 • Graha Hana
+                  Resmi Berizin PPIU Kemenag RI No. U.284/2024 • Graha Al-Mabrur
                   Haramain, Jl. Kemang Raya No. 88, Jakarta Selatan
                 </p>
               </div>

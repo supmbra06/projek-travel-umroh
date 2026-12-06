@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Katalog Paket Umroh 2027",
   description:
-    "Jelajahi daftar lengkap paket Umroh Reguler, VIP Haram View, Umroh Ramadhan, dan Umroh Plus Wisata Muslim dari Hana Travel Umroh.",
+    "Jelajahi daftar lengkap paket Umroh Reguler, VIP Haram View, Umroh Ramadhan, dan Umroh Plus Wisata Muslim dari Al-Mabrur Wisata.",
 };
 
 export default async function PackagesPage({

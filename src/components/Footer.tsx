@@ -20,8 +20,10 @@ export function Footer() {
             <BrandMark light />
             <p className="text-sm leading-relaxed text-white/75">
               Penyelenggara Perjalanan Ibadah Umroh (PPIU) resmi di bawah naungan{" "}
-              <strong className="text-white">PT Hana Wisata Haramain</strong>.
-              Berkomitmen menghadirkan bimbingan manasik sesuai sunnah serta
+              <strong className="text-white">
+                PT Al-Mabrur Berkah Haramain
+              </strong>
+              . Berkomitmen menghadirkan bimbingan manasik sesuai sunnah serta
               pelayanan amanah, transparan, dan nyaman bagi seluruh jamaah.
             </p>
             <div className="inline-flex items-center gap-2 rounded-xl border border-[#e8c97a]/30 bg-white/10 px-3 py-2 text-xs text-[#e8c97a]">
@@ -89,8 +91,8 @@ export function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#e8c97a]" />
                 <span>
-                  Graha Hana Haramain, Jl. Kemang Raya No. 88, Jakarta Selatan
-                  12730
+                  Graha Al-Mabrur Haramain, Jl. Kemang Raya No. 88, Jakarta
+                  Selatan 12730
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
@@ -99,7 +101,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#e8c97a]" />
-                <span>salam@hanatravel.id</span>
+                <span>salam@almabrurwisata.id</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Clock className="h-4 w-4 shrink-0 text-[#e8c97a]" />
@@ -115,7 +117,7 @@ export function Footer() {
             </h3>
             <p className="mt-4 text-xs leading-relaxed text-white/75">
               Seluruh pembayaran jamaah hanya ditransfer ke rekening resmi atas
-              nama <strong>PT Hana Wisata Haramain</strong>:
+              nama <strong>PT Al-Mabrur Berkah Haramain</strong>:
             </p>
             <div className="mt-3 space-y-2">
               <div className="rounded-xl border border-white/15 bg-white/5 px-3.5 py-2.5 text-xs">
@@ -142,8 +144,8 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-6 text-xs text-white/65 sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} PT Hana Wisata Haramain (Hana
-            Travel Umroh). Hak Cipta Dilindungi.
+            &copy; {new Date().getFullYear()} PT Al-Mabrur Berkah Haramain
+            (Al-Mabrur Wisata). Hak Cipta Dilindungi.
           </p>
           <div className="flex items-center gap-4">
             <span>SISKOPATUH Terintegrasi</span>

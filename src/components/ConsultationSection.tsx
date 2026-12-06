@@ -5,8 +5,8 @@ import { useState } from "react";
 
 const FAQ_ITEMS = [
   {
-    q: "Bagaimana cara memastikan legalitas dan keamanan dana di Hana Travel Umroh?",
-    a: "PT Hana Wisata Haramain terdaftar resmi di Kementerian Agama RI sebagai PPIU dengan SK No. U.284 Tahun 2024 (Akreditasi A) dan terintegrasi sistem SISKOPATUH. Seluruh pembayaran hanya ditransfer ke rekening resmi perusahaan atas nama PT Hana Wisata Haramain.",
+    q: "Bagaimana cara memastikan legalitas dan keamanan dana di Al-Mabrur Wisata?",
+    a: "PT Al-Mabrur Berkah Haramain terdaftar resmi di Kementerian Agama RI sebagai PPIU dengan SK No. U.284 Tahun 2024 (Akreditasi A) dan terintegrasi sistem SISKOPATUH. Seluruh pembayaran hanya ditransfer ke rekening resmi perusahaan atas nama PT Al-Mabrur Berkah Haramain.",
   },
   {
     q: "Apa saja syarat dokumen awal untuk mendaftar umroh?",
@@ -139,7 +139,7 @@ export function ConsultationSection() {
                   Permintaan Konsultasi Terkirim!
                 </h4>
                 <p className="mt-1 text-sm text-emerald-800">
-                  Jazakumullahu khairan. Konsultan Hana Travel Umroh akan segera
+                  Jazakumullahu khairan. Konsultan Al-Mabrur Wisata akan segera
                   menghubungi nomor WhatsApp Anda pada jam operasional.
                 </p>
                 <button

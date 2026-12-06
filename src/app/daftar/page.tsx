@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Pendaftaran Jamaah Umroh Online",
   description:
-    "Formulir pendaftaran umroh resmi Hana Travel Umroh. Pilih paket, tentukan tipe kamar, isi data jamaah, dan dapatkan kode booking langsung.",
+    "Formulir pendaftaran umroh resmi Al-Mabrur Wisata. Pilih paket, tentukan tipe kamar, isi data jamaah, dan dapatkan kode booking langsung.",
 };
 
 export default async function RegisterPage({

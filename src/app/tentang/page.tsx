@@ -15,7 +15,7 @@ import { DEMO_HOTLINE_DISPLAY } from "@/lib/format";
 export const metadata: Metadata = {
   title: "Tentang Kami & Legalitas",
   description:
-    "Mengenal PT Hana Wisata Haramain (Hana Travel Umroh), legalitas resmi PPIU Kemenag RI, pembimbing ibadah, dan komitmen 5 Pasti Umroh.",
+    "Mengenal PT Al-Mabrur Berkah Haramain (Al-Mabrur Wisata), legalitas resmi PPIU Kemenag RI, pembimbing ibadah, dan komitmen 5 Pasti Umroh.",
 };
 
 const ASATIDZ = [
@@ -45,7 +45,7 @@ export default function AboutPage() {
             <div className="lg:col-span-7">
               <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold text-[#e8c97a]">
                 <ShieldCheck className="h-4 w-4" />
-                PT Hana Wisata Haramain
+                PT Al-Mabrur Berkah Haramain
               </span>
               <h1 className="mt-4 font-serif text-4xl font-bold sm:text-5xl">
                 Melayani Tamu Allah dengan Amanah, Ilmu &amp; Sepenuh Hati
@@ -77,7 +77,7 @@ export default function AboutPage() {
               <div className="overflow-hidden rounded-3xl border border-white/15 shadow-2xl">
                 <img
                   src="/images/jamaah-keberangkatan.jpg"
-                  alt="Keluarga jamaah Hana Travel Umroh di bandara"
+                  alt="Keluarga jamaah Al-Mabrur Wisata di bandara"
                   className="h-80 w-full object-cover"
                 />
               </div>
@@ -165,7 +165,7 @@ export default function AboutPage() {
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-sm font-bold text-[#0b3b2e]">
               <MapPin className="h-4 w-4 text-[#c69738]" />
-              Graha Hana Haramain • Jl. Kemang Raya No. 88, Jakarta Selatan
+              Graha Al-Mabrur Haramain • Jl. Kemang Raya No. 88, Jakarta Selatan
             </div>
             <div className="flex items-center gap-2 text-sm text-[#52605a]">
               <Phone className="h-4 w-4 text-[#c69738]" />
