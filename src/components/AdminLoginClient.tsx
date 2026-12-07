@@ -36,7 +36,7 @@ export function AdminLoginClient() {
   }
 
   function fillDemoCredentials() {
-    setEmail("admin@almabrurwisata.id");
+    setEmail("admin@hanatravel.id");
     setPassword("HanaAdmin2026!");
     setError(null);
   }
@@ -48,7 +48,7 @@ export function AdminLoginClient() {
           <ShieldCheck className="h-6 w-6" />
         </div>
         <h1 className="mt-4 font-serif text-3xl font-bold text-[#0b3b2e]">
-          Portal Pengelola Al-Mabrur Wisata
+          Portal Pengelola Almabrur Wisata
         </h1>
         <p className="mt-1.5 text-sm text-[#52605a]">
           Masuk untuk mengelola paket umroh, verifikasi pembayaran DP,
@@ -78,7 +78,7 @@ export function AdminLoginClient() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@almabrurwisata.id"
+              placeholder="admin@hanatravel.id"
               className="w-full rounded-xl border border-[#dcd4c4] bg-[#faf8f5] py-2.5 pr-3 pl-10 text-sm focus:border-[#0b3b2e] focus:bg-white focus:outline-none"
             />
           </div>
@@ -130,7 +130,7 @@ export function AdminLoginClient() {
           </button>
         </div>
         <div className="mt-2 space-y-0.5 font-mono text-[#4b5a54]">
-          <div>Email: admin@almabrurwisata.id</div>
+          <div>Email: admin@hanatravel.id</div>
           <div>Sandi: HanaAdmin2026!</div>
         </div>
       </div> */}

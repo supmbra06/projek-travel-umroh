@@ -19,6 +19,13 @@ declare global {
 }
 
 function createLibsqlClient(): Client {
+  const remoteUrl = process.env.TURSO_DATABASE_URL;
+  if (remoteUrl) {
+    return createClient({
+      url: remoteUrl,
+      authToken: process.env.TURSO_AUTH_TOKEN,
+    });
+  }
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
